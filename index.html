@@ -28,7 +28,7 @@ body{background:var(--bg);color:var(--text);font-family:'Segoe UI','Hiragino San
 .sync-bar{background:#0a1a0a;border-bottom:1px solid #1a3a1a;padding:8px 20px;
   display:flex;align-items:center;gap:12px;font-size:12px;flex-wrap:wrap;}
 .sync-status{display:flex;align-items:center;gap:6px;}
-.sync-dot{width:8px;height:8px;border-radius:50%;background:#667;}
+.sync-dot{width:8px;height:8px;border-radius:50%;background:#666;}
 .sync-dot.ok{background:#4caf50;box-shadow:0 0 6px #4caf5080;}
 .sync-dot.syncing{background:#f59e0b;animation:pulse 1s infinite;}
 .sync-dot.error{background:#ef5350;}
@@ -127,32 +127,4 @@ input[type="text"]{width:180px;}
 .modal p{color:var(--text2);font-size:13px;line-height:1.6;margin-bottom:10px;}
 .modal-actions{display:flex;gap:8px;margin-top:18px;justify-content:flex-end;}
 .file-drop{border:2px dashed var(--border);border-radius:8px;padding:20px;text-align:center;
-  color:var(--text2);font-size:13px;cursor:pointer;transition:all .2s;margin-top:12px;}
-.file-drop:hover,.file-drop.drag-over{border-color:var(--gold);color:var(--gold);}
-
-/* Toast */
-.toast{position:fixed;bottom:20px;right:20px;background:var(--bg3);border:1px solid var(--gold);
-  color:var(--text);padding:10px 16px;border-radius:8px;font-size:13px;z-index:300;
-  transform:translateY(100px);opacity:0;transition:all .3s;max-width:300px;}
-.toast.show{transform:translateY(0);opacity:1;}
-
-.info-box{background:#1a1a00;border:1px solid #4a4a00;border-radius:8px;padding:11px 14px;
-  margin-bottom:12px;font-size:12px;color:#cccc80;line-height:1.6;grid-column:1/-1;}
-.info-box strong{color:var(--gold2);}
-#fileInput{display:none;}
-</style>
-</head>
-<body>
-
-<!-- Header -->
-<div class="header">
-  <div style="font-size:24px">üÉè</div>
-  
-  
-  
-  
-  
-  
-  Ä Ü  Ä  
-  Ä  
-   Ü  Ä Ü  Ä 
+  color:var(--text2);font-size:13px;cursor:pointer;transition:all 
